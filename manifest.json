@@ -1,0 +1,26 @@
+{
+  "name": "Sentencia SP287/2026 — Biblioteca Legal Colombiana",
+  "short_name": "SP287 · Ley Colombia",
+  "description": "Fallo histórico Corte Suprema: la prostitución es explotación sexual. Biblioteca Legal Colombiana Vol.10",
+  "start_url": "/index.html",
+  "display": "standalone",
+  "background_color": "#1a1a2e",
+  "theme_color": "#1a1a2e",
+  "orientation": "portrait",
+  "categories": ["education", "legal"],
+  "lang": "es",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
