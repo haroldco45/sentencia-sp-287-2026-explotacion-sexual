@@ -1,0 +1,810 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Sentencia SP287/2026 — Explotación Sexual | Biblioteca Legal Colombiana</title>
+<meta name="description" content="Fallo histórico de la Corte Suprema de Justicia de Colombia. Sentencia SP287 de 2026: La prostitución es explotación sexual, no trabajo."/>
+<meta name="theme-color" content="#1a1a2e"/>
+<meta property="og:title" content="Sentencia SP287/2026 — Corte Suprema Colombia"/>
+<meta property="og:description" content="Fallo histórico: la prostitución es explotación sexual y no puede considerarse trabajo. Biblioteca Legal Colombiana Vol.10"/>
+<meta property="og:image" content="https://via.placeholder.com/1200x630/1a1a2e/ffd700?text=Sentencia+SP287+2026"/>
+<meta property="og:url" content="https://vibraspositivashm.netlify.app/ley-prostitucion"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<link rel="manifest" href="manifest.json"/>
+<link rel="apple-touch-icon" href="icon-192.png"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Source+Serif+4:wght@300;400;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet"/>
+<style>
+:root{
+  --negro:#0d0d14;
+  --azul-noche:#1a1a2e;
+  --azul-medio:#16213e;
+  --azul-acento:#0f3460;
+  --oro:#c9a84c;
+  --oro-claro:#f0c96e;
+  --rojo:#c62828;
+  --texto:#e8e0d0;
+  --texto-suave:#b0a898;
+  --blanco:#faf8f2;
+  --verde-justicia:#1b5e20;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  background:var(--azul-noche);
+  color:var(--texto);
+  font-family:'Source Serif 4',Georgia,serif;
+  font-weight:300;
+  line-height:1.7;
+  overflow-x:hidden;
+}
+
+/* ── FONDO TEXTURA ── */
+body::before{
+  content:'';
+  position:fixed;top:0;left:0;right:0;bottom:0;
+  background:
+    radial-gradient(ellipse at 20% 20%, rgba(201,168,76,0.07) 0%, transparent 50%),
+    radial-gradient(ellipse at 80% 80%, rgba(15,52,96,0.4) 0%, transparent 50%),
+    repeating-linear-gradient(0deg,transparent,transparent 40px,rgba(255,255,255,0.015) 40px,rgba(255,255,255,0.015) 41px),
+    repeating-linear-gradient(90deg,transparent,transparent 40px,rgba(255,255,255,0.015) 40px,rgba(255,255,255,0.015) 41px);
+  pointer-events:none;z-index:0;
+}
+
+/* ── CABECERA INSTITUCIONAL ── */
+header{
+  position:relative;z-index:10;
+  background:linear-gradient(135deg,var(--negro) 0%,var(--azul-medio) 60%,var(--azul-acento) 100%);
+  border-bottom:3px solid var(--oro);
+  padding:0;
+  overflow:hidden;
+}
+header::after{
+  content:'';
+  position:absolute;bottom:0;left:0;right:0;height:1px;
+  background:linear-gradient(90deg,transparent,var(--oro-claro),transparent);
+}
+
+.escudo-banner{
+  display:flex;align-items:center;gap:16px;
+  padding:18px 20px 14px;
+  border-bottom:1px solid rgba(201,168,76,0.2);
+}
+.escudo-svg{
+  width:52px;height:52px;flex-shrink:0;
+  filter:drop-shadow(0 0 12px rgba(201,168,76,0.4));
+}
+.banner-texto{flex:1}
+.banner-texto .vol{
+  font-family:'JetBrains Mono',monospace;
+  font-size:10px;letter-spacing:3px;
+  color:var(--oro);text-transform:uppercase;
+  opacity:0.85;
+}
+.banner-texto h1{
+  font-family:'Playfair Display',serif;
+  font-size:clamp(15px,4vw,20px);
+  font-weight:900;color:var(--blanco);
+  line-height:1.2;
+  margin:2px 0;
+}
+.banner-texto .subtitulo-h{
+  font-size:11px;color:var(--texto-suave);
+  letter-spacing:0.5px;
+}
+
+.fecha-fallo{
+  background:rgba(0,0,0,0.3);
+  padding:10px 20px;
+  display:flex;justify-content:space-between;align-items:center;
+  flex-wrap:wrap;gap:8px;
+}
+.fecha-fallo .etiqueta{
+  font-family:'JetBrains Mono',monospace;
+  font-size:10px;letter-spacing:2px;
+  color:var(--oro);text-transform:uppercase;
+}
+.fecha-fallo .valor{
+  font-family:'JetBrains Mono',monospace;
+  font-size:13px;color:var(--blanco);font-weight:600;
+}
+.badge-historico{
+  background:var(--rojo);
+  color:white;font-size:9px;font-weight:700;
+  letter-spacing:2px;padding:4px 10px;
+  border-radius:2px;text-transform:uppercase;
+  animation:pulso 2s ease-in-out infinite;
+}
+@keyframes pulso{0%,100%{box-shadow:0 0 0 0 rgba(198,40,40,0.5)}50%{box-shadow:0 0 0 8px rgba(198,40,40,0)}}
+
+/* ── RESUMEN EJECUTIVO ── */
+.resumen-ejecutivo{
+  position:relative;z-index:5;
+  margin:20px 16px;
+  background:linear-gradient(135deg,rgba(201,168,76,0.12),rgba(201,168,76,0.04));
+  border:1px solid rgba(201,168,76,0.35);
+  border-left:4px solid var(--oro);
+  border-radius:4px;
+  padding:18px 18px 16px;
+}
+.resumen-ejecutivo .titulo-sec{
+  font-family:'JetBrains Mono',monospace;
+  font-size:9px;letter-spacing:3px;
+  color:var(--oro);text-transform:uppercase;
+  margin-bottom:10px;
+}
+.resumen-ejecutivo p{
+  font-size:14px;line-height:1.75;
+  color:var(--blanco);font-weight:400;
+}
+.resumen-ejecutivo strong{color:var(--oro-claro);}
+
+/* ── NAVEGACIÓN ── */
+nav.tabs{
+  position:sticky;top:0;z-index:100;
+  background:var(--negro);
+  border-bottom:2px solid var(--azul-acento);
+  overflow-x:auto;
+  scrollbar-width:none;
+  display:flex;
+}
+nav.tabs::-webkit-scrollbar{display:none}
+.tab-btn{
+  flex-shrink:0;
+  padding:14px 18px;
+  background:none;border:none;cursor:pointer;
+  font-family:'Source Serif 4',serif;
+  font-size:12px;font-weight:600;
+  color:var(--texto-suave);
+  letter-spacing:0.3px;
+  border-bottom:2px solid transparent;
+  margin-bottom:-2px;
+  transition:all 0.25s;
+  white-space:nowrap;
+}
+.tab-btn.activo{
+  color:var(--oro-claro);
+  border-bottom-color:var(--oro);
+  background:rgba(201,168,76,0.06);
+}
+.tab-btn:hover{color:var(--texto);}
+
+/* ── SECCIONES ── */
+.seccion{
+  display:none;
+  padding:20px 16px 40px;
+  position:relative;z-index:5;
+  animation:fadeIn 0.3s ease;
+}
+.seccion.activa{display:block;}
+@keyframes fadeIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+
+.sec-titulo{
+  font-family:'Playfair Display',serif;
+  font-size:clamp(18px,5vw,26px);
+  font-weight:700;
+  color:var(--blanco);
+  margin-bottom:6px;
+  line-height:1.2;
+}
+.sec-titulo span{color:var(--oro);}
+.sec-subtitulo{
+  font-size:12px;color:var(--texto-suave);
+  letter-spacing:1px;text-transform:uppercase;
+  margin-bottom:20px;
+  padding-bottom:12px;
+  border-bottom:1px solid rgba(201,168,76,0.15);
+}
+
+/* ── TARJETAS PUNTO CLAVE ── */
+.punto{
+  background:rgba(255,255,255,0.03);
+  border:1px solid rgba(255,255,255,0.07);
+  border-radius:6px;
+  padding:16px 18px;
+  margin-bottom:14px;
+  position:relative;
+  overflow:hidden;
+  transition:border-color 0.2s;
+}
+.punto::before{
+  content:'';
+  position:absolute;left:0;top:0;bottom:0;width:3px;
+  background:var(--oro);
+}
+.punto:hover{border-color:rgba(201,168,76,0.25);}
+.punto .num{
+  font-family:'JetBrains Mono',monospace;
+  font-size:10px;letter-spacing:2px;
+  color:var(--oro);text-transform:uppercase;
+  margin-bottom:6px;display:block;
+}
+.punto h3{
+  font-family:'Playfair Display',serif;
+  font-size:15px;font-weight:700;
+  color:var(--blanco);margin-bottom:8px;
+}
+.punto p{font-size:13.5px;color:var(--texto);line-height:1.7;}
+.punto .cita{
+  margin-top:10px;
+  padding:10px 14px;
+  background:rgba(0,0,0,0.25);
+  border-left:3px solid rgba(201,168,76,0.5);
+  font-style:italic;
+  font-size:13px;
+  color:var(--oro-claro);
+  border-radius:0 4px 4px 0;
+}
+
+/* ── TABLA LEGAL ── */
+.tabla-legal{
+  width:100%;border-collapse:collapse;
+  margin:16px 0;font-size:13px;
+}
+.tabla-legal th{
+  background:var(--azul-acento);
+  color:var(--oro-claro);
+  font-family:'JetBrains Mono',monospace;
+  font-size:10px;letter-spacing:1.5px;
+  text-transform:uppercase;
+  padding:10px 12px;text-align:left;
+}
+.tabla-legal td{
+  padding:10px 12px;
+  border-bottom:1px solid rgba(255,255,255,0.05);
+  color:var(--texto);vertical-align:top;
+}
+.tabla-legal tr:last-child td{border-bottom:none;}
+.tabla-legal tr:hover td{background:rgba(255,255,255,0.02);}
+.ok{color:#4caf50;font-weight:600;font-size:15px;}
+.no{color:#ef5350;font-weight:600;font-size:15px;}
+
+/* ── LÍNEA TIEMPO ── */
+.timeline{padding:8px 0;}
+.tl-item{
+  display:flex;gap:14px;
+  margin-bottom:20px;
+  position:relative;
+}
+.tl-item::before{
+  content:'';
+  position:absolute;left:18px;top:36px;bottom:-20px;width:1px;
+  background:linear-gradient(180deg,var(--oro),transparent);
+}
+.tl-item:last-child::before{display:none;}
+.tl-dot{
+  flex-shrink:0;width:36px;height:36px;
+  border-radius:50%;
+  background:var(--azul-acento);
+  border:2px solid var(--oro);
+  display:flex;align-items:center;justify-content:center;
+  font-family:'JetBrains Mono',monospace;
+  font-size:11px;color:var(--oro);font-weight:600;
+}
+.tl-content{flex:1;padding-top:4px;}
+.tl-content .tl-fecha{
+  font-family:'JetBrains Mono',monospace;
+  font-size:10px;color:var(--oro);
+  letter-spacing:1px;margin-bottom:3px;
+}
+.tl-content h4{
+  font-family:'Playfair Display',serif;
+  font-size:14px;color:var(--blanco);font-weight:700;
+  margin-bottom:4px;
+}
+.tl-content p{font-size:13px;color:var(--texto-suave);}
+
+/* ── GLOSARIO ── */
+.termino{
+  padding:14px 0;
+  border-bottom:1px solid rgba(255,255,255,0.06);
+}
+.termino:last-child{border-bottom:none;}
+.termino dt{
+  font-family:'Playfair Display',serif;
+  font-size:15px;font-weight:700;
+  color:var(--oro-claro);margin-bottom:4px;
+}
+.termino dd{font-size:13px;color:var(--texto);line-height:1.6;}
+.termino .art{
+  display:inline-block;margin-top:5px;
+  font-family:'JetBrains Mono',monospace;
+  font-size:10px;color:var(--texto-suave);
+  background:rgba(255,255,255,0.05);
+  padding:2px 8px;border-radius:2px;
+}
+
+/* ── ALERTA IMPACTO ── */
+.alerta{
+  margin:16px 0;
+  padding:14px 16px;
+  border-radius:4px;
+  font-size:13px;line-height:1.6;
+}
+.alerta.info{
+  background:rgba(15,52,96,0.5);
+  border:1px solid rgba(63,131,248,0.3);
+  color:#90caf9;
+}
+.alerta.advertencia{
+  background:rgba(198,40,40,0.12);
+  border:1px solid rgba(198,40,40,0.3);
+  color:#ef9a9a;
+}
+.alerta.exito{
+  background:rgba(27,94,32,0.2);
+  border:1px solid rgba(76,175,80,0.3);
+  color:#a5d6a7;
+}
+.alerta strong{display:block;margin-bottom:4px;font-weight:600;}
+
+/* ── FICHA TÉCNICA ── */
+.ficha{
+  background:rgba(0,0,0,0.25);
+  border:1px solid rgba(201,168,76,0.2);
+  border-radius:6px;
+  overflow:hidden;
+}
+.ficha-row{
+  display:flex;
+  border-bottom:1px solid rgba(255,255,255,0.05);
+}
+.ficha-row:last-child{border-bottom:none;}
+.ficha-label{
+  flex:0 0 40%;
+  padding:10px 14px;
+  background:rgba(255,255,255,0.02);
+  font-family:'JetBrains Mono',monospace;
+  font-size:10px;letter-spacing:1px;
+  color:var(--oro);text-transform:uppercase;
+  display:flex;align-items:center;
+  border-right:1px solid rgba(255,255,255,0.05);
+}
+.ficha-valor{
+  flex:1;padding:10px 14px;
+  font-size:13px;color:var(--texto);
+}
+
+/* ── BOTÓN COMPARTIR ── */
+.btn-compartir{
+  display:flex;align-items:center;justify-content:center;gap:10px;
+  width:100%;padding:14px;margin-top:20px;
+  background:linear-gradient(135deg,#25D366,#128C7E);
+  color:white;border:none;border-radius:6px;cursor:pointer;
+  font-family:'Source Serif 4',serif;
+  font-size:14px;font-weight:600;
+  letter-spacing:0.3px;
+  transition:opacity 0.2s;
+}
+.btn-compartir:hover{opacity:0.88;}
+
+/* ── FOOTER ── */
+footer{
+  position:relative;z-index:5;
+  text-align:center;
+  padding:20px 16px;
+  border-top:1px solid rgba(201,168,76,0.15);
+  font-size:11px;
+  color:var(--texto-suave);
+  letter-spacing:0.5px;
+}
+footer span{color:var(--oro);opacity:0.8;}
+
+/* ── BANNER COLECCIÓN ── */
+.coleccion-banner{
+  margin:20px 0 0;
+  padding:12px 16px;
+  background:linear-gradient(135deg,rgba(15,52,96,0.4),rgba(10,30,60,0.6));
+  border:1px solid rgba(201,168,76,0.2);
+  border-radius:4px;
+  font-size:12px;color:var(--texto-suave);
+  text-align:center;
+}
+.coleccion-banner strong{color:var(--oro-claro);}
+
+/* ── INSTALL BANNER ── */
+#installBanner{
+  display:none;
+  position:fixed;bottom:0;left:0;right:0;z-index:999;
+  background:var(--negro);
+  border-top:2px solid var(--oro);
+  padding:14px 16px;
+  display:none;
+  align-items:center;gap:12px;
+}
+#installBanner p{flex:1;font-size:13px;color:var(--texto);}
+#installBanner button{
+  background:var(--oro);color:var(--negro);
+  border:none;padding:8px 16px;border-radius:4px;
+  font-weight:700;font-size:12px;cursor:pointer;
+  white-space:nowrap;
+}
+#installBanner .cerrar-btn{
+  background:none;color:var(--texto-suave);
+  border:none;font-size:18px;cursor:pointer;padding:4px;
+}
+</style>
+</head>
+<body>
+
+<!-- CABECERA -->
+<header>
+  <div class="escudo-banner">
+    <!-- Escudo simplificado en SVG -->
+    <svg class="escudo-svg" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M50 5 L90 20 L90 60 Q90 85 50 97 Q10 85 10 60 L10 20 Z" fill="#0f3460" stroke="#c9a84c" stroke-width="2"/>
+      <rect x="30" y="15" width="40" height="25" fill="#ffd700" rx="1"/>
+      <rect x="30" y="42" width="40" height="20" fill="#003893" rx="1"/>
+      <rect x="30" y="64" width="40" height="18" fill="#ce1126" rx="1"/>
+      <circle cx="50" cy="82" r="6" fill="#c9a84c"/>
+      <path d="M44 82 Q50 76 56 82" stroke="#0d0d14" stroke-width="1.5" fill="none"/>
+    </svg>
+    <div class="banner-texto">
+      <div class="vol">Biblioteca Legal Colombiana · Vol. 10</div>
+      <h1>Sentencia SP287 de 2026</h1>
+      <div class="subtitulo-h">Corte Suprema de Justicia — Sala de Casación Penal</div>
+    </div>
+  </div>
+  <div class="fecha-fallo">
+    <div>
+      <div class="etiqueta">Fecha del fallo</div>
+      <div class="valor">11 de mayo de 2026</div>
+    </div>
+    <div>
+      <div class="etiqueta">Magistrado ponente</div>
+      <div class="valor">Jorge H. Díaz Soto</div>
+    </div>
+    <div><span class="badge-historico">Fallo Histórico</span></div>
+  </div>
+</header>
+
+<!-- RESUMEN EJECUTIVO -->
+<div class="resumen-ejecutivo">
+  <div class="titulo-sec">⚖️ Resumen ejecutivo</div>
+  <p>La Corte Suprema de Justicia declaró que la <strong>prostitución es explotación sexual</strong>, no trabajo. Establece un precedente histórico en Colombia: quienes pagan no son "clientes" sino <strong>explotadores sexuales</strong>, y los cuerpos humanos no pueden ser objeto de comercio.</p>
+</div>
+
+<!-- NAVEGACIÓN -->
+<nav class="tabs" role="tablist">
+  <button class="tab-btn activo" onclick="mostrarTab('fallo')" role="tab">⚖️ El Fallo</button>
+  <button class="tab-btn" onclick="mostrarTab('puntos')" role="tab">📋 Puntos Clave</button>
+  <button class="tab-btn" onclick="mostrarTab('marco')" role="tab">📚 Marco Legal</button>
+  <button class="tab-btn" onclick="mostrarTab('historia')" role="tab">🕐 Antecedentes</button>
+  <button class="tab-btn" onclick="mostrarTab('glosario')" role="tab">📖 Glosario</button>
+</nav>
+
+<!-- ══════════════ TAB: EL FALLO ══════════════ -->
+<section id="fallo" class="seccion activa">
+  <div class="sec-titulo">El <span>Fallo Histórico</span></div>
+  <div class="sec-subtitulo">Sentencia SP287 — 11 mayo 2026</div>
+
+  <div class="ficha">
+    <div class="ficha-row">
+      <div class="ficha-label">Sentencia</div>
+      <div class="ficha-valor">SP287 de 2026</div>
+    </div>
+    <div class="ficha-row">
+      <div class="ficha-label">Corporación</div>
+      <div class="ficha-valor">Corte Suprema de Justicia — Sala de Casación Penal</div>
+    </div>
+    <div class="ficha-row">
+      <div class="ficha-label">Fecha</div>
+      <div class="ficha-valor">11 de mayo de 2026</div>
+    </div>
+    <div class="ficha-row">
+      <div class="ficha-label">M. Ponente</div>
+      <div class="ficha-valor">Jorge Hernán Díaz Soto (Vicepresidente de la Sala)</div>
+    </div>
+    <div class="ficha-row">
+      <div class="ficha-label">Procesado</div>
+      <div class="ficha-valor">Luis Carlos Toro Cano</div>
+    </div>
+    <div class="ficha-row">
+      <div class="ficha-label">Delito</div>
+      <div class="ficha-valor">Explotación sexual comercial agravada de menores de edad (Medellín)</div>
+    </div>
+    <div class="ficha-row">
+      <div class="ficha-label">Condena</div>
+      <div class="ficha-valor"><strong style="color:var(--rojo)">248 meses de prisión</strong> (confirmada en casación)</div>
+    </div>
+    <div class="ficha-row">
+      <div class="ficha-label">Víctimas</div>
+      <div class="ficha-valor">4 menores (3 niñas, 1 niño) entre 11 y 13 años — barrio Belén Altavista, Medellín</div>
+    </div>
+  </div>
+
+  <div class="alerta advertencia" style="margin-top:18px">
+    <strong>⚠️ ¿Cambió la ley?</strong>
+    Este fallo NO modifica el Código Penal ni crea leyes nuevas. Establece una línea <strong>jurisprudencial</strong> vinculante: es la aplicación e interpretación del derecho vigente con un enfoque de derechos humanos.
+  </div>
+
+  <div class="alerta exito">
+    <strong>✅ Alcance del fallo</strong>
+    Sus consideraciones sobre la prostitución trascienden el caso penal y fijan la postura oficial de la Corte Suprema sobre cómo debe entenderse y juzgarse la prostitución y la explotación sexual en Colombia.
+  </div>
+
+  <button class="btn-compartir" onclick="compartirWA()">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+    Compartir por WhatsApp
+  </button>
+</section>
+
+<!-- ══════════════ TAB: PUNTOS CLAVE ══════════════ -->
+<section id="puntos" class="seccion">
+  <div class="sec-titulo">Puntos <span>Clave</span></div>
+  <div class="sec-subtitulo">Doctrina establecida por la Corte</div>
+
+  <div class="punto">
+    <span class="num">Punto 01 — Definición jurídica</span>
+    <h3>La prostitución es explotación sexual</h3>
+    <p>La Corte rechazó que la prostitución pueda verse como una actividad neutral o voluntaria en términos abstractos.</p>
+    <div class="cita">"La prostitución no puede ser comprendida como una actividad neutra o voluntaria en términos abstractos, sino como un sistema de desigualdad y discriminación basado en el sexo."</div>
+  </div>
+
+  <div class="punto">
+    <span class="num">Punto 02 — El cuerpo humano</span>
+    <h3>Los cuerpos no están en el mercado</h3>
+    <p>El alto tribunal fue enfático: los cuerpos y la integridad sexual de las personas están por fuera del comercio y no pueden ser objeto de ninguna transacción económica.</p>
+    <div class="cita">"Las personas no son productos para el consumo, pues sus cuerpos e integridad sexual están por fuera del comercio."</div>
+  </div>
+
+  <div class="punto">
+    <span class="num">Punto 03 — Nuevo lenguaje jurídico</span>
+    <h3>No más "clientes" ni "usuarios"</h3>
+    <p>La Corte rechazó términos que normalizan la compra del cuerpo ajeno y ordenó usar lenguaje que refleje la realidad de la explotación.</p>
+    <div class="cita">Nuevo lenguaje oficial: <strong>"explotadores sexuales directos"</strong>, <strong>"prostituyentes"</strong> o <strong>"demandantes"</strong>.</div>
+  </div>
+
+  <div class="punto">
+    <span class="num">Punto 04 — Dignidad humana</span>
+    <h3>Normalización de lo femenino como mercancía</h3>
+    <p>Para el alto tribunal, la prostitución normaliza la "mercantilización de lo femenino", sostiene una visión sexista de los roles de género y obstruye relaciones basadas en igualdad, consentimiento libre y dignidad.</p>
+  </div>
+
+  <div class="punto">
+    <span class="num">Punto 05 — Cadena de explotación</span>
+    <h3>Quien paga es el primer eslabón</h3>
+    <p>La sentencia reiteró que quien paga por acceder sexualmente a una persona se convierte en el primer eslabón de la cadena de explotación, no en un simple consumidor de servicios.</p>
+  </div>
+
+  <div class="punto">
+    <span class="num">Punto 06 — Enfoque ONU</span>
+    <h3>Respaldo de organismos internacionales</h3>
+    <p>El fallo se sustenta en informes de la Relatora Especial de la ONU sobre prostitución y estudios sobre trauma, señalando que las víctimas pueden sufrir estrés postraumático e intentos de suicidio.</p>
+  </div>
+</section>
+
+<!-- ══════════════ TAB: MARCO LEGAL ══════════════ -->
+<section id="marco" class="seccion">
+  <div class="sec-titulo">Marco <span>Legal</span></div>
+  <div class="sec-subtitulo">Legislación vigente en Colombia — 2026</div>
+
+  <table class="tabla-legal">
+    <thead>
+      <tr>
+        <th>Conducta</th>
+        <th>Estado</th>
+        <th>Base legal</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Prostitución adulta voluntaria</td>
+        <td><span class="ok">✓</span> No prohibida</td>
+        <td>No hay norma que la prohíba expresamente</td>
+      </tr>
+      <tr>
+        <td>Explotación sexual</td>
+        <td><span class="no">✗</span> Delito grave</td>
+        <td>Arts. 213–216 Cód. Penal (Ley 599/2000)</td>
+      </tr>
+      <tr>
+        <td>Proxenetismo / rufianería</td>
+        <td><span class="no">✗</span> Delito</td>
+        <td>Art. 213 Cód. Penal</td>
+      </tr>
+      <tr>
+        <td>Trata de personas</td>
+        <td><span class="no">✗</span> Delito grave</td>
+        <td>Art. 188A Cód. Penal — Ley 985/2005</td>
+      </tr>
+      <tr>
+        <td>Actos sexuales con menor de 14</td>
+        <td><span class="no">✗</span> Delito grave</td>
+        <td>Art. 209 Cód. Penal</td>
+      </tr>
+      <tr>
+        <td>Explotación sexual comercial de menores</td>
+        <td><span class="no">✗</span> Delito agravado</td>
+        <td>Arts. 213A–218A Cód. Penal — Ley 1336/2009</td>
+      </tr>
+      <tr>
+        <td>Turismo sexual con menores</td>
+        <td><span class="no">✗</span> Delito</td>
+        <td>Ley 1336/2009 (refuerza marco de protección)</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div class="alerta info">
+    <strong>📌 Ley 1336 de 2009</strong>
+    Fortaleció el marco legal contra la explotación sexual de menores, incluyendo el turismo sexual infantil. Complementa los Arts. 208–218A del Código Penal (Ley 599 de 2000).
+  </div>
+
+  <div class="alerta advertencia">
+    <strong>⚖️ Tensión jurisprudencial</strong>
+    La sentencia SP287/2026 de la Corte Suprema (Sala Penal) entra en tensión con la sentencia T-629/2010 de la Corte Constitucional, que reconoció ciertos derechos laborales a personas en contexto de prostitución. Colombia no ha legislado para resolver esta tensión.
+  </div>
+
+  <div class="coleccion-banner">
+    📚 Esta sentencia hace parte de la<br/>
+    <strong>Biblioteca Legal Colombiana — Vibras Positivas HM</strong><br/>
+    Vol.1: Deudas · Vol.2: Derechos del consumidor · Vol.3: Multas de tránsito<br/>
+    Vol.4: Derechos laborales · Vol.5: Pensiones · Vol.6: Arrendamiento<br/>
+    Vol.7: Acciones constitucionales · Vol.8: Convivencia · Vol.9: Mujer<br/>
+    <strong>Vol.10: Explotación sexual (SP287/2026) ← Esta app</strong>
+  </div>
+</section>
+
+<!-- ══════════════ TAB: ANTECEDENTES ══════════════ -->
+<section id="historia" class="seccion">
+  <div class="sec-titulo"><span>Antecedentes</span> Jurídicos</div>
+  <div class="sec-subtitulo">Línea jurisprudencial en Colombia</div>
+
+  <div class="timeline">
+    <div class="tl-item">
+      <div class="tl-dot">99</div>
+      <div class="tl-content">
+        <div class="tl-fecha">LEY 599 DE 2000</div>
+        <h4>Código Penal Colombiano</h4>
+        <p>Establece los delitos base: proxenetismo, inducción a la prostitución, explotación sexual y trata de personas (Arts. 188A, 208–218A).</p>
+      </div>
+    </div>
+    <div class="tl-item">
+      <div class="tl-dot">09</div>
+      <div class="tl-content">
+        <div class="tl-fecha">LEY 1336 DE 2009</div>
+        <h4>Protección de menores contra explotación sexual</h4>
+        <p>Fortaleció el marco legal contra la explotación sexual comercial de niños, niñas y adolescentes, incluyendo turismo sexual y pornografía infantil.</p>
+      </div>
+    </div>
+    <div class="tl-item">
+      <div class="tl-dot">10</div>
+      <div class="tl-content">
+        <div class="tl-fecha">SENTENCIA T-629/2010</div>
+        <h4>Corte Constitucional reconoce derechos laborales</h4>
+        <p>La Corte Constitucional estableció que el trabajo sexual, ejercido voluntariamente entre adultos, puede reconocerse como trabajo y sus practicantes tienen derechos laborales. Instó al Congreso a legislar.</p>
+      </div>
+    </div>
+    <div class="tl-item">
+      <div class="tl-dot">26</div>
+      <div class="tl-content">
+        <div class="tl-fecha">SENTENCIA SP287/2026</div>
+        <h4>Corte Suprema: es explotación, no trabajo ← NUEVO</h4>
+        <p>La Sala Penal reencuadra jurídicamente la prostitución como explotación sexual y violencia estructural, marcando distancia de la T-629/2010. No deroga la ley pero crea una nueva línea jurisprudencial vinculante en materia penal.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="alerta info">
+    <strong>🔑 ¿Qué sigue?</strong>
+    Colombia sigue sin ley específica que regule o prohíba la prostitución adulta. La tensión entre ambas sentencias solo se resolverá con una ley del Congreso o una nueva decisión de la Corte Constitucional.
+  </div>
+</section>
+
+<!-- ══════════════ TAB: GLOSARIO ══════════════ -->
+<section id="glosario" class="seccion">
+  <div class="sec-titulo">Glosario <span>Jurídico</span></div>
+  <div class="sec-subtitulo">Términos clave según la sentencia SP287/2026</div>
+
+  <dl>
+    <div class="termino">
+      <dt>Explotación sexual</dt>
+      <dd>Práctica que instrumentaliza el cuerpo de otra persona para satisfacción sexual propia a cambio de pago, aprovechando condiciones de vulnerabilidad, desigualdad o poder.</dd>
+      <span class="art">Arts. 213–216 Código Penal</span>
+    </div>
+    <div class="termino">
+      <dt>Prostituyente / Explotador sexual directo</dt>
+      <dd>Término acuñado por la Corte SP287/2026 para referirse a quien paga por servicios sexuales. Reemplaza el término "cliente" o "usuario" que la Corte considera normalizador de la explotación.</dd>
+      <span class="art">SP287/2026 (nuevo lenguaje jurídico)</span>
+    </div>
+    <div class="termino">
+      <dt>Proxenetismo</dt>
+      <dd>Conducta de quien induce, facilita u obtiene provecho de la prostitución ajena. Es delito en Colombia independientemente del consentimiento de la persona explotada.</dd>
+      <span class="art">Art. 213 Código Penal</span>
+    </div>
+    <div class="termino">
+      <dt>Trata de personas</dt>
+      <dd>Captación, transporte, traslado o acogida de personas mediante engaño, coacción u otros medios para su explotación sexual, laboral u otras formas de explotación.</dd>
+      <span class="art">Art. 188A Código Penal — Ley 985/2005</span>
+    </div>
+    <div class="termino">
+      <dt>ESCNNA</dt>
+      <dd>Explotación Sexual Comercial de Niños, Niñas y Adolescentes. Categoría especialmente protegida, con penas agravadas. El fallo SP287/2026 se originó en un caso de ESCNNA.</dd>
+      <span class="art">Ley 1336/2009 — Arts. 213A–218A C.P.</span>
+    </div>
+    <div class="termino">
+      <dt>Línea jurisprudencial</dt>
+      <dd>Serie de decisiones judiciales del mismo tribunal sobre un tema, que crean precedente vinculante. SP287/2026 establece una nueva línea en materia penal sobre explotación sexual.</dd>
+      <span class="art">Art. 235 Constitución Política</span>
+    </div>
+    <div class="termino">
+      <dt>Casación</dt>
+      <dd>Recurso extraordinario ante la Corte Suprema para revisar sentencias de segunda instancia. SP287/2026 fue emitida en sede de casación, por eso tiene la máxima autoridad penal.</dd>
+      <span class="art">Arts. 180–199 Ley 906/2004 (C.P.P.)</span>
+    </div>
+    <div class="termino">
+      <dt>Violencia estructural</dt>
+      <dd>Concepto reconocido en el fallo. Se refiere a formas de violencia producidas por desigualdades sociales, económicas y de género, que no requieren un agresor identificable pero producen daño sistemático.</dd>
+      <span class="art">Enfoque DDHH — ONU — SP287/2026</span>
+    </div>
+  </dl>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <p>Información con fines educativos. Consulte siempre a un abogado para su caso específico.</p>
+  <p style="margin-top:6px"><span>Desarrollada por Vibras Positivas HM — Derechos de Autor Reservados</span></p>
+</footer>
+
+<!-- INSTALL BANNER -->
+<div id="installBanner">
+  <p>📲 Instala esta app en tu celular para consultarla sin internet</p>
+  <button id="installBtn">Instalar</button>
+  <button class="cerrar-btn" onclick="document.getElementById('installBanner').style.display='none'">✕</button>
+</div>
+
+<script>
+// ── Tabs ──
+function mostrarTab(id){
+  document.querySelectorAll('.seccion').forEach(s=>s.classList.remove('activa'));
+  document.querySelectorAll('.tab-btn').forEach(b=>b.classList.remove('activo'));
+  document.getElementById(id).classList.add('activa');
+  const idx=['fallo','puntos','marco','historia','glosario'].indexOf(id);
+  document.querySelectorAll('.tab-btn')[idx].classList.add('activo');
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+
+// ── WhatsApp ──
+function compartirWA(){
+  const txt=encodeURIComponent(
+    "⚖️ *FALLO HISTÓRICO — Colombia* (11 mayo 2026)\n\n" +
+    "*Sentencia SP287/2026 — Corte Suprema de Justicia*\n\n" +
+    "🔴 La prostitución es *explotación sexual*, no trabajo.\n" +
+    "👤 Quienes pagan son *explotadores*, no clientes.\n" +
+    "⛓️ Condena: *248 meses* por ESCNNA en Medellín.\n\n" +
+    "📚 Biblioteca Legal Colombiana Vol.10\n" +
+    "Desarrollada por *Vibras Positivas HM*\n\n" +
+    "ℹ️ El fallo NO cambia el Código Penal, establece jurisprudencia vinculante."
+  );
+  window.open("https://wa.me/?text="+txt,'_blank');
+}
+
+// ── PWA Install ──
+let deferredPrompt;
+window.addEventListener('beforeinstallprompt',e=>{
+  e.preventDefault();deferredPrompt=e;
+  const b=document.getElementById('installBanner');
+  b.style.display='flex';
+});
+document.getElementById('installBtn')?.addEventListener('click',async()=>{
+  if(!deferredPrompt)return;
+  deferredPrompt.prompt();
+  const{outcome}=await deferredPrompt.userChoice;
+  deferredPrompt=null;
+  document.getElementById('installBanner').style.display='none';
+});
+
+// ── Service Worker ──
+if('serviceWorker' in navigator){
+  window.addEventListener('load',()=>{
+    navigator.serviceWorker.register('sw.js')
+      .then(()=>console.log('SW registrado'))
+      .catch(e=>console.log('SW error:',e));
+  });
+}
+</script>
+</body>
+</html>
